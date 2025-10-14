@@ -30,3 +30,20 @@ v1.43.10
   - Better type safety and validation.
   - Huge performance boost (in theory).
   - More minor integrations like ordinals to EnumItem properties, and others.
+
+v1.43.11
+- SeraEnumerations Improvements:
+  - Functionality improvements.
+  - Metrics - Rigorous Testing Suite:
+    - 86 Optionals Tested - 3 Failures (Currently being investigated - to do with iterating)
+    - Test Enums Created: 4
+    - Total Enum Items: 15
+    - Memory Usage: 316.00 KB
+    - Coverage: 33 < c > 100
+    - ms Creations: 0.00 < ms > 0.08
+    - Passing Rate: 9 100%s, 83.3%, 93.3%, 33.3% (on iterations).
+    - Skipping Rate: 1.2%
+    - Feature Coverage: 93.7%
+    - Script Size: 901 Lines
+    - Enumeration Module Size: Not disclosable.
+    - Efficiency: Pretty good for the features it provides, but horrible if we exclude that factor. I will probably have to recode this from scratch as testing it actually messed up the original code quite a bit.
