@@ -7,6 +7,7 @@
   - Synchronous (SERA-RT8)
   - Apollyon (SERA-XT16) (2026 AUDIT)
   - Typhon (SERA-XTX18) (UNDOCUMENTED) (PLAY GROUND) (FIRST RUN)
+- Reborn-X (SOLUS)
   - Solomans (SOLUS-IVX??) (UNDOCUMENTED) (IN DEVELOPMENT)
 
 ### Base Reborn Engine
