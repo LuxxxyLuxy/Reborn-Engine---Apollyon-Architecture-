@@ -6,8 +6,8 @@
 - Reborn-E (SERA)
   - Synchronous (SERA-RT8)
   - Apollyon (SERA-XT16) (2026 AUDIT)
-  - Typhon (SERA-XTX18) (UNDOCUMENTED) (PLAY GROUND)
-  - ?????? (IN DEVELOPMENT)
+  - Typhon (SERA-XTX18) (UNDOCUMENTED) (PLAY GROUND) (FIRST RUN)
+  - Solomans (SOLUS-IVX??) (UNDOCUMENTED) (IN DEVELOPMENT)
 
 ### Base Reborn Engine
 Base Reborn Engine has two distinctive features (compared to Reborn-E): 1) Several (**ROAMING**) Executive Components; and 2) Highly Event-Driven. 
